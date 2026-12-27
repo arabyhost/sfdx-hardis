@@ -40,7 +40,7 @@ pipeline {
     }
 
     // Run every day at midnight - adjust cron expression as needed
-    // Cron format reference: https://crontab.cronhub.io/
+    // Cron format reference: https://www.jenkins.io/doc/book/pipeline/syntax/#cron-syntax
     triggers {
         cron('H 0 * * *')
     }

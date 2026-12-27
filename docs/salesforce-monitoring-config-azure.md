@@ -70,7 +70,7 @@ Examples:
 
 ```yaml
 schedules:
-- cron: "0 4 * * *" # Cron format -> https://crontab.cronhub.io/
+- cron: "0 4 * * *" # Cron format -> https://crontab.guru/
   always: "true"
   branches:
     # MANUAL: Add your monitored branches here
@@ -95,11 +95,11 @@ schedules:
 
 The schedule is already included in **azure-pipelines.yml**.
 
-The default is every day at 4 AM, but you can update the [CRON expression](https://crontab.cronhub.io/).
+The default is every day at 4 AM, but you can update the [CRON expression](https://arabyhost.com/en/tools/cron-generator/).
 
 ```yaml
 schedules:
-- cron: "0 4 * * *" # Cron format -> https://crontab.cronhub.io/
+- cron: "0 4 * * *" # Cron format -> https://crontab.guru/
 ```
 
 When updated, commit and push.

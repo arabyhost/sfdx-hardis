@@ -17,7 +17,7 @@
 # Doc & support: https://sfdx-hardis.cloudity.com/salesforce-monitoring-home/
 
 schedules:
-  - cron: "0 4 * * *" # Cron format -> https://crontab.cronhub.io/
+  - cron: "0 4 * * *" # Cron format -> https://crontab.guru/
     always: "true"
     branches:
       # MANUAL: Add your monitored branches here

@@ -50,7 +50,7 @@ description: Learn how to configure a monitoring repository for a Salesforce Org
 
 - Go to **Project -> Build -> Pipeline schedules**
 - Click on **New schedule**
-- Enter a custom interval pattern as a [CRON expression](https://crontab.cronhub.io/){target=blank}, for example:
+- Enter a custom interval pattern as a [CRON expression](https://arabyhost.com/en/tools/cron-generator/){target=blank}, for example:
   - `0 1 * * *` will run the monitoring job **every day at 1 AM**
   - `0 22 * * *` will run the monitoring job **every day at 10 PM**
 - Select the CRON TimeZone (for example `[UTC+2] Paris`)

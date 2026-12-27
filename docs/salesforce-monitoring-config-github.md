@@ -57,14 +57,14 @@ Examples:
 
 The schedule is already included in **org-monitoring.yml** on the **main** branch.
 
-The default is every day at midnight, but you can update the [CRON expression](https://crontab.cronhub.io/).
+The default is every day at midnight, but you can update the [CRON expression](https://arabyhost.com/en/tools/cron-generator/).
 
 ```yaml
 on:
   push:
   # Automatically run every day at midnight
   schedule:
-    - cron: "0 0 * * *" # Cron format -> https://crontab.cronhub.io/
+    - cron: "0 0 * * *" # Cron format -> https://crontab.guru/
 ```
 
 <!-- training-links:start -->

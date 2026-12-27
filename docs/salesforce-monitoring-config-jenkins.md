@@ -99,7 +99,7 @@ Commit the updated `Jenkinsfile` and push it to each monitoring branch. Jenkins 
 
 ## Schedule the monitoring job
 
-The schedule is embedded inside the `Jenkinsfile` as a [cron trigger](https://crontab.cronhub.io/):
+The schedule is embedded inside the `Jenkinsfile` as a [cron trigger](https://www.jenkins.io/doc/book/pipeline/syntax/#cron-syntax):
 
 ```groovy
 triggers {
